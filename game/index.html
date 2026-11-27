@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — A Turkey Escape Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2a1a08; height: 100%; }
+  body {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif; color: #fff6e0;
+  }
+  #wrap { width: min(96vw, 960px); }
+  canvas {
+    width: 100%; height: auto; display: block; border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5); background: #ffcf8a;
+    touch-action: none; cursor: pointer;
+  }
+  #help { text-align: center; font-size: 14px; margin-top: 10px; opacity: 0.85; }
+  #help b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="540"></canvas>
+  <div id="help"><b>SPACE</b> jump (twice = double jump) &nbsp;·&nbsp; <b>DOWN</b> slide &nbsp;·&nbsp; <b>← →</b> move &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> sound &nbsp;·&nbsp; click the on-screen JUMP / SLIDE buttons</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
